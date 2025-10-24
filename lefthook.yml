@@ -1,0 +1,7 @@
+extends:
+  - ./.lefthook/**/*.yml
+
+commit-msg:
+  commands:
+    check-msg:
+      run: npx commitlint --edit "{1}"
